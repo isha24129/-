@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- 電話番号が自動的にリンク扱いにされるのを防ぐ。 -->
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- ファビコン画像の指定。 -->
+    <link rel="icon" type="image/png" href="fav.png" />
+
+    <!--【開発用】検索除外　本番公開したら必ず削除すること！-->
+    <meta name="robots" content="noindex,nofollow" />
+
+    <!--ブラウザのスタイルの削除-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/destyle.css@4.0.1/destyle.min.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet" />
+
+    <!--基本のスタイルの設置-->
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <title>コーディング課題01</title>
+    <meta name="description" content="ページの内容を表す文章" />
+
+    <script src="./js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header_inner wrapper">
+        <h1><img src="./image/logo@2x.png" alt="Swishing" width="131" height="36" /></h1>
+
+        <button type="button" class="header_btn" aria-label="メニュー開閉ボタン" aria-expanded="false" aria-controls="header_nav">
+          <span class="header_btn-line"></span>
+        </button>
+
+        <nav id="header_nav" class="header_nav">
+          <ul class="header_nav-list">
+            <li>
+              <a href="">コンセプト</a>
+            </li>
+            <li>
+              <a href="">商品一覧</a>
+            </li>
+            <li>
+              <a href="">おすすめ商品</a>
+            </li>
+            <li>
+              <a href="">お問い合わせ</a>
+            </li>
+          </ul>
+          <ul class="header_nav-list header_nav-listSystem">
+            <li>
+              <a href="">
+                <p><img src="./image/login.svg" alt="" /></p>
+                ログイン
+              </a>
+            </li>
+            <li>
+              <a href="">
+                <p><img src="./image/cart.svg" alt="" /></p>
+                カート
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="mv">
+        <img src="./image/mv@2x.jpg" alt="大小さまざまな青・白・グレーの丸皿が壁一面に並べられ、幾何学的な模様や花柄があしらわれたデコレーションの写真" width="1440" height="666" />
+      </div>
+    </header>
+
+    <div class="wrapper">
+      <!-- おすすめ商品 -->
+      <section class="section_space">
+        <h2 class="section_title">おすすめ商品</h2>
+
+        <div class="item_wrap">
+          <ul class="item_list">
+            <li class="item_list-3">
+              <img src="./image/item01@2x.jpg" alt="" width="360" height="276" />
+              <h3 class="item_title">商品登録01の商品</h3>
+              <p class="item_price">￥1,760円<span> (税込)</span></p>
+            </li>
+            <li class="item_list-3">
+              <img src="./image/item02@2x.jpg" alt="" width="360" height="276" />
+              <h3 class="item_title">商品登録01の商品</h3>
+              <p class="item_price">￥1,760円<span> (税込)</span></p>
+            </li>
+            <li class="item_list-3">
+              <img src="./image/item03@2x.jpg" alt="" width="360" height="276" />
+              <h3 class="item_title">商品登録01の商品</h3>
+              <p class="item_price">￥1,760円<span> (税込)</span></p>
+            </li>
+          </ul>
+
+          <div class="button_wrap button_center">
+            <a href="" class="button">おすすめ商品の一覧</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 新着商品 -->
+      <section class="section_space">
+        <h2 class="section_title">新着商品</h2>
+
+        <div class="item_wrap">
+          <ul class="item_list new_item_list">
+            <li class="item_list-4">
+              <img src="./image/item01@2x.jpg" alt="" width="360" height="276" />
+              <h3 class="item_title">商品登録01の商品</h3>
+              <p class="item_price">￥1,760円<span> (税込)</span></p>
+            </li>
+            <li class="item_list-4">
+              <img src="./image/item02@2x.jpg" alt="" width="360" height="276" />
+              <h3 class="item_title">商品登録01の商品</h3>
+              <p class="item_price">￥1,760円<span> (税込)</span></p>
+            </li>
+            <li class="item_list-4">
+              <img src="./image/item03@2x.jpg" alt="" width="360" height="276" />
+              <h3 class="item_title">商品登録01の商品</h3>
+              <p class="item_price">￥1,760円<span> (税込)</span></p>
+            </li>
+            <li class="item_list-4">
+              <img src="./image/item03@2x.jpg" alt="" width="360" height="276" />
+              <h3 class="item_title">商品登録01の商品</h3>
+              <p class="item_price">￥1,760円<span> (税込)</span></p>
+            </li>
+            <li class="item_list-4">
+              <img src="./image/item01@2x.jpg" alt="" width="360" height="276" />
+              <h3 class="item_title">商品登録01の商品</h3>
+              <p class="item_price">￥1,760円<span> (税込)</span></p>
+            </li>
+            <li class="item_list-4">
+              <img src="./image/item02@2x.jpg" alt="" width="360" height="276" />
+              <h3 class="item_title">商品登録01の商品</h3>
+              <p class="item_price">￥1,760円<span> (税込)</span></p>
+            </li>
+            <li class="item_list-4">
+              <img src="./image/item03@2x.jpg" alt="" width="360" height="276" />
+              <h3 class="item_title">商品登録01の商品</h3>
+              <p class="item_price">￥1,760円<span> (税込)</span></p>
+            </li>
+            <li class="item_list-4">
+              <img src="./image/item03@2x.jpg" alt="" width="360" height="276" />
+              <h3 class="item_title">商品登録01の商品</h3>
+              <p class="item_price">￥1,760円<span> (税込)</span></p>
+            </li>
+          </ul>
+
+          <div class="button_wrap button_center">
+            <a href="" class="button">その他の商品をみる</a>
+          </div>
+        </div>
+      </section>
+    </div>
+    <!-- /.wrapper -->
+
+    <footer class="footer">
+      <div class="footer_inner wrapper">
+        <div class="footer_address">
+          <p>Swishing</p>
+          <address>
+            <p>住所：大阪市西区〇〇-〇〇〇〇〇〇</p>
+            <p>TEL：06-0000-0000</p>
+          </address>
+        </div>
+
+        <nav>
+          <div class="footer_nav">
+            <ul class="footer_nav-list">
+              <li>
+                <a href="">シリーズから選ぶ</a>
+              </li>
+              <li>
+                <a href="">用途から選ぶ</a>
+              </li>
+            </ul>
+            <ul class="footer_nav-list">
+              <li>
+                <a href="">コンセプト</a>
+              </li>
+              <li>
+                <a href="">商品一覧</a>
+              </li>
+              <li>
+                <a href="">おすすめ商品</a>
+              </li>
+              <li>
+                <a href="">お問い合わせ</a>
+              </li>
+            </ul>
+            <ul class="footer_nav-list">
+              <li>
+                <a href="">ログイン カート</a>
+              </li>
+              <li>
+                <a href="">会員登録</a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <ul class="footer_nav-privacy wrapper">
+        <li>
+          <a href="">プライバシーポリシー</a>
+        </li>
+        <li>
+          <a href="">特定商取引法に関する表記</a>
+        </li>
+      </ul>
+    </footer>
+  </body>
+</html>
